@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victoria Salvatore</title>
+<link rel="alternate" hreflang="en" href="https://thesuperd20.github.io/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://thesuperd20.github.io/pt/">
+<link rel="alternate" hreflang="es" href="https://thesuperd20.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://thesuperd20.github.io/">
+<script>
+(function () {
+  var ls = navigator.languages || [navigator.language || "en"];
+  for (var i = 0; i < ls.length; i++) {
+    var l = (ls[i] || "").slice(0, 2).toLowerCase();
+    if (l === "pt" || l === "es" || l === "en") { location.replace("/" + l + "/" + location.search); return; }
+  }
+  location.replace("/en/" + location.search);
+})();
+</script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body><main class="wrap doc"><h1>Victoria Salvatore</h1><ul><li><a href="/en/" hreflang="en">The Tuscan Will</a></li><li><a href="/pt/" hreflang="pt-BR">Toda mulher nesta casa tem um segredo</a></li><li><a href="/es/" hreflang="es">Todas las mujeres de esta casa guardan un secreto</a></li></ul></main></body>
+</html>
